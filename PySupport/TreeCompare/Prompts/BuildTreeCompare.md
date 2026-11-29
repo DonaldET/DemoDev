@@ -62,7 +62,7 @@ We observe from the example that file names in **TreeA** must be unique, but fil
 
 ## 1. Comparison semantics
 
-The comparison is one-directional: every file in TreeA must have at least one matching file in TreeB. Note the file names in TreeA must be unique.
+The comparison is one-directional: every file in **TreeA** must have at least one matching file in **TreeB**. Note the file names in TreeA must be unique.
 
 A file matches in the two trees when:
 - Its filename is identical, using Windows case-insensitive filename comparison, and
